@@ -88,6 +88,30 @@ body.watching .viewer-buttons .watch-exit:hover{color:var(--ink)}
 @media(min-width:601px){.discover-collections{max-width:1000px}.discover-collection-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:600px){.discover-collection-grid{gap:8px}.discover-collection-grid .discovery-tile{min-height:106px}.discover-category-grid .discovery-tile{min-height:92px}.discover-category-grid .discovery-tile:nth-child(5n+1){padding-right:42px}.discover-category-grid .discovery-tile:nth-child(5n+1) .collection-icon{width:26px;height:26px;right:8px}}
 @media(max-width:350px){.discover-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.discover-category-grid .discovery-tile:nth-child(5n+1){grid-column:span 1;padding-right:9px}.discover-category-grid .discovery-tile:nth-child(5n+1) .collection-icon{position:static;transform:none;width:25px;height:25px}}
+/*   Home-only compact bento rhythm; Discover retains its own layout */
+#homeCatalogueList{grid-template-columns:repeat(12,minmax(0,1fr));gap:9px;align-items:stretch;max-width:850px}
+#homeCatalogueList>.catalogue-tile,#homeCatalogueList>.discovery-tile{grid-column:span 4;min-width:0}
+#homeCatalogueList>.catalogue-tile .catalogue-art{aspect-ratio:1.12/1;max-height:145px;padding:24px 7px 7px}
+#homeCatalogueList>.catalogue-tile .catalogue-art-title{font-size:clamp(13px,2.8vw,18px)}
+#homeCatalogueList>.catalogue-tile .catalogue-copy{padding:7px 8px;gap:3px}
+#homeCatalogueList>.catalogue-tile .catalogue-title{font-size:13px;line-height:1.18}
+#homeCatalogueList>.catalogue-tile .catalogue-context,#homeCatalogueList>.catalogue-tile .catalogue-release{font-size:10px}
+#homeCatalogueList>.discovery-tile{min-height:0;gap:4px;padding:11px;justify-content:center}
+#homeCatalogueList .collection-name{font-size:clamp(14px,2.7vw,19px);overflow-wrap:normal;word-break:normal;hyphens:auto}
+#homeCatalogueList .collection-caption{font-size:10px}
+#homeCatalogueList .collection-link{font-size:10px;margin-top:2px}
+#homeCatalogueList>.collection-new{grid-column:span 4;background:radial-gradient(ellipse at 92% 0%,#73513c,#402c43 48%,#201626);justify-content:center}
+#homeCatalogueList>.collection-new .collection-icon{width:30px;height:30px;margin-bottom:3px}
+#homeCatalogueList>.collection-wide{grid-column:span 9;min-height:85px;padding:12px 64px 12px 14px;background:linear-gradient(115deg,#482d42,#31243c 65%,#3e2c43);justify-content:center}
+#homeCatalogueList>.collection-wide .collection-icon{position:absolute;right:17px;top:50%;transform:translateY(-50%);width:38px;height:38px;opacity:.8}
+#homeCatalogueList>.collection-wide .collection-name{font-size:21px}
+#homeCatalogueList>.collection-short{grid-column:span 3;min-height:85px;padding:8px;gap:3px;background:linear-gradient(140deg,#4a354c,#25192e)}
+#homeCatalogueList>.collection-short .collection-icon{width:20px;height:20px}
+#homeCatalogueList>.collection-short .collection-name{font-size:14px}
+#homeCatalogueList>.collection-short .collection-caption{display:none}
+#homeCatalogueList>.collection-genre{background:radial-gradient(ellipse at 88% 5%,#51435c,#302339 58%,#211829)}
+@media(max-width:600px){#homeCatalogueList{gap:7px}#homeCatalogueList>.catalogue-tile .catalogue-art{max-height:120px}#homeCatalogueList>.discovery-tile{padding:9px}#homeCatalogueList>.collection-wide{padding:10px 50px 10px 12px;min-height:78px}#homeCatalogueList>.collection-wide .collection-icon{right:12px;width:30px;height:30px}#homeCatalogueList>.collection-short{padding:7px;min-height:78px}#homeCatalogueList>.collection-short .collection-name{font-size:12px}#homeCatalogueList .collection-name{font-size:14px}#homeCatalogueList>.collection-wide .collection-name{font-size:19px}}
+@media(max-width:350px){#homeCatalogueList>.catalogue-tile .catalogue-title{font-size:12px}#homeCatalogueList>.collection-wide{grid-column:span 8}#homeCatalogueList>.collection-short{grid-column:span 4}#homeCatalogueList>.discovery-tile{padding:7px}#homeCatalogueList .collection-name{font-size:13px}}
 </style>
 </head>
 <body>
